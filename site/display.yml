@@ -17,10 +17,20 @@ fields:
 
 # Header menu, in this order (leave it out to keep the default menu, which adds the timeline,
 # map, data and about pages when they exist). Built-in paths need no label:
-# /collections/ /agents/ /subjects/ /timeline/ /map/ /data/ /about/. Other paths need ja and en, e.g.
+# /collections/ /agents/ /subjects/ /timeline/ /map/ /data/ /about/ /news/. Other paths need ja and en, e.g.
 #   - path: /links/
 #     ja: 関連リンク
 #     en: Links
+
+# Links to other sites, shown as the last column of the footer (none without this part).
+# Each needs a url and a label in the site's language.
+links:
+  - url: https://www.archives.go.jp/
+    ja: 国立公文書館
+    en: National Archives of Japan
+  - url: https://www.digital.archives.go.jp/
+    ja: 国立公文書館デジタルアーカイブ
+    en: National Archives of Japan Digital Archive
 
 # Accent colour (links and buttons) and its hover colour, as #rgb or #rrggbb.
 # Accent colour (optional). Left unset so the LDAS design keeps its own colours.
