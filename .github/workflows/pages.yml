@@ -18,7 +18,7 @@ concurrency:
 
 env:
   ENGINE_REPO: nakamura196/archives-lite
-  ENGINE_REF: 5837577803cfb9d3215777baeb2647e59509dd43
+  ENGINE_REF: 02c80fa9314cd0866d2435ae20051ca4e172c709
 
 jobs:
   build:
